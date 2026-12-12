@@ -1,0 +1,5 @@
+{
+  "public_key": "teuD+TJk2v7yaORwcxVRrK6ammSbj/fZzlZ8NWzKQQo=",
+  "signature": "jNzuWjDxQ/eEJAZwiIaG7GmpM3cQ62o8UNOHs6ClKwePYeQeKtA7VR4qMmHSL6fHNCBcxL0JEtQuX4pmiCDjAw==",
+  "statement": "{\"execution_id\":\"5f0f0f1e-1111-4c4c-8aaa-0123456789ab\",\"function_id\":\"7a1b2c3d-2222-4d4d-9bbb-abcdefabcdef\",\"provider_id\":\"9c8d7e6f-3333-4e4e-8ccc-1234567890ab\",\"status\":\"success\",\"input_hash\":\"21425da57c66c7f34b8ad6251726f1725e5aa441198c82d59a3818ea16f297d4\",\"output_hash\":\"4e0730f238f81de137ff27d89ec3bcc3ebadf95107661387df82043c4ec25475\",\"public_key\":\"teuD+TJk2v7yaORwcxVRrK6ammSbj/fZzlZ8NWzKQQo=\",\"duration_ms\":2,\"signed_at\":\"2026-12-12T18:00:00Z\"}"
+}
