@@ -47,10 +47,10 @@ duration, and timestamp.
   blocks inline and third-party scripts, but moving tokens to httpOnly cookies
   is not done.
 - Email delivery is required for email verification and password reset. When
-  `RESEND_API_KEY` is unset those endpoints return 503, and money-moving or
-  provider-capacity endpoints are gated behind verification. Deploy and execute
-  remain available within the account's prepaid balance so the quickstart works
-  without a card.
+  `RESEND_API_KEY` is unset those endpoints return 503, and withdrawals /
+  payout destinations are gated behind verification. Deploy, execute, card
+  top-ups, and provider node registration remain available: execution is
+  bounded by prepaid credits and provider results by signed Ed25519 proofs.
 - SSO/WebAuthn and formal compliance (SOC 2) are not implemented.
 
 ## Platform operations
