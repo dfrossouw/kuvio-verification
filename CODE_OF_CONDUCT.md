@@ -16,7 +16,7 @@ data, or sustained disruption of discussions.
 
 ## Enforcement
 
-Report issues privately to **conduct@kuvio.dev**. Maintainers will review
+Report issues privately to **daniel@rossouw.me**. Maintainers will review
 reports, keep reporter identity confidential where possible, and may warn,
 remove content, or ban participants. Maintainers are held to the same standard.
 

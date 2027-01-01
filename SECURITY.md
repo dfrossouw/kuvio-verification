@@ -12,7 +12,7 @@ The hosted platform is a managed service; do not deploy it from this repository.
 
 ## Reporting a vulnerability
 
-Email **security@kuvio.dev** with:
+Email **daniel@rossouw.me** with:
 
 - a description of the issue and the affected component/version,
 - reproduction steps or a minimal proof of concept,
