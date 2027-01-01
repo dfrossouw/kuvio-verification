@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>Kuvio Provider</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <script src="/assets/config.js"></script>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" width="20" height="20">
+            <path d="M9.5 5.5v21" stroke="white" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="M24.5 6.2 13 16l11.5 9.8" stroke="white" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+            <circle cx="13" cy="16" r="3.1" fill="white"/>
+          </svg>
+        </span>
+        <div>
+          <div class="brand-name">Kuvio</div>
+          <div class="brand-sub">Provider app</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="Sections">
+        <button class="nav-item active" data-view="overview">Overview</button>
+        <button class="nav-item" data-view="schedule">Schedule</button>
+        <button class="nav-item" data-view="compute">Compute</button>
+        <button class="nav-item" data-view="account">Account</button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="foot-status" id="foot-status"><span class="dot"></span> Checking…</div>
+        <a class="foot-link" href="https://kuvio.dev/app/provider" target="_blank" rel="noopener">Hosted console ↗</a>
+        <div class="foot-version" id="foot-version"></div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Overview</h1>
+          <p id="page-sub" class="page-sub">Local compute node control</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="endpoint" id="endpoint"></span>
+          <button class="btn btn-secondary" id="doctor-btn">Run diagnostics</button>
+          <button class="btn btn-primary" id="toggle-btn">Start node</button>
+        </div>
+      </header>
+
+      <main class="content" id="view">
+        <div class="loading">Loading provider state…</div>
+      </main>
+    </div>
+  </div>
+  <div class="toast-stack" id="toasts" aria-live="polite"></div>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

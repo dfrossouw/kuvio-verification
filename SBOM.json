@@ -1,0 +1,124 @@
+{
+	"Path": "github.com/dfrossouw/kuvio-verification/provider",
+	"Main": true,
+	"Dir": "/Users/daniel/personal/kuvio/dist/kuvio-open-source/provider",
+	"GoMod": "/Users/daniel/personal/kuvio/dist/kuvio-open-source/provider/go.mod",
+	"GoVersion": "1.26.0"
+}
+{
+	"Path": "github.com/Masterminds/semver/v3",
+	"Version": "v3.5.0",
+	"Time": "2026-04-30T15:39:17Z",
+	"Indirect": true,
+	"Dir": "/Users/daniel/go/pkg/mod/github.com/!masterminds/semver/v3@v3.5.0",
+	"GoMod": "/Users/daniel/go/pkg/mod/cache/download/github.com/!masterminds/semver/v3/@v/v3.5.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=",
+	"GoModSum": "h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM="
+}
+{
+	"Path": "github.com/chzyer/readline",
+	"Version": "v1.5.0",
+	"Time": "2022-04-13T14:35:28Z",
+	"Indirect": true
+}
+{
+	"Path": "github.com/dlclark/regexp2/v2",
+	"Version": "v2.11.0",
+	"Time": "2026-10-26T23:19:53Z",
+	"Indirect": true,
+	"Dir": "/Users/daniel/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.11.0",
+	"GoMod": "/Users/daniel/go/pkg/mod/cache/download/github.com/dlclark/regexp2/v2/@v/v2.11.0.mod",
+	"GoVersion": "1.25",
+	"Sum": "h1:z5uRPHav+eTVpoffDSuUP2KPS4f1ONZaPDK73S8HA0w=",
+	"GoModSum": "h1:avUrQvPaLz2DrFNHJF0taWAFFX2C1GMSSoeiqFjcBmU="
+}
+{
+	"Path": "github.com/dop251/goja",
+	"Version": "v0.0.0-20261212133855-a8f0896b366b",
+	"Time": "2026-12-12T13:38:55Z",
+	"Dir": "/Users/daniel/go/pkg/mod/github.com/dop251/goja@v0.0.0-20261212133855-a8f0896b366b",
+	"GoMod": "/Users/daniel/go/pkg/mod/cache/download/github.com/dop251/goja/@v/v0.0.0-20261212133855-a8f0896b366b.mod",
+	"GoVersion": "1.26.0",
+	"Sum": "h1:+vckbU0+p29pt9eg4+C4JcGQKrlGVf/FlNp2Y2FZ00w=",
+	"GoModSum": "h1:L1yoLBco9M3b2Gdh1UZHg+BIePeAdV1bwknaLLxAgoc="
+}
+{
+	"Path": "github.com/dop251/goja_nodejs",
+	"Version": "v0.0.0-20211022123610-8dd9abb0616d",
+	"Time": "2021-10-22T12:36:10Z",
+	"Indirect": true
+}
+{
+	"Path": "github.com/go-sourcemap/sourcemap",
+	"Version": "v2.1.3+incompatible",
+	"Time": "2020-03-11T07:38:44Z",
+	"Indirect": true,
+	"Dir": "/Users/daniel/go/pkg/mod/github.com/go-sourcemap/sourcemap@v2.1.3+incompatible",
+	"GoMod": "/Users/daniel/go/pkg/mod/cache/download/github.com/go-sourcemap/sourcemap/@v/v2.1.3+incompatible.mod",
+	"Sum": "h1:W1iEw64niKVGogNgBN3ePyLFfuisuzeidWPMPWmECqU=",
+	"GoModSum": "h1:F8jJfvm2KbVjc5NqelyYJmf/v5J0dwNLS2mL4sNA1Jg="
+}
+{
+	"Path": "github.com/goccy/go-yaml",
+	"Version": "v1.19.2",
+	"Time": "2026-01-08T01:12:13Z",
+	"Indirect": true,
+	"Dir": "/Users/daniel/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+	"GoMod": "/Users/daniel/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+	"GoVersion": "1.21.0",
+	"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+	"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+}
+{
+	"Path": "github.com/google/pprof",
+	"Version": "v0.0.0-20230207041349-798e818bf904",
+	"Time": "2023-02-07T04:13:49Z",
+	"Indirect": true,
+	"Dir": "/Users/daniel/go/pkg/mod/github.com/google/pprof@v0.0.0-20230207041349-798e818bf904",
+	"GoMod": "/Users/daniel/go/pkg/mod/cache/download/github.com/google/pprof/@v/v0.0.0-20230207041349-798e818bf904.mod",
+	"GoVersion": "1.19",
+	"Sum": "h1:4/hN5RUoecvl+RmJRE2YxKWtnnQls6rQjjW5oV7qg2U=",
+	"GoModSum": "h1:uglQLonpP8qtYCYyzA+8c/9qtqgA3qsXGYqCPKARAFg="
+}
+{
+	"Path": "github.com/ianlancetaylor/demangle",
+	"Version": "v0.0.0-20220319035150-800ac71e25c2",
+	"Time": "2022-03-19T03:51:50Z",
+	"Indirect": true
+}
+{
+	"Path": "golang.org/x/mod",
+	"Version": "v0.41.0",
+	"Time": "2026-08-24T20:56:42Z",
+	"Indirect": true
+}
+{
+	"Path": "golang.org/x/sync",
+	"Version": "v0.24.0",
+	"Time": "2026-09-23T16:28:17Z",
+	"Indirect": true
+}
+{
+	"Path": "golang.org/x/sys",
+	"Version": "v0.0.0-20220310020820-b874c991c1a5",
+	"Time": "2022-03-10T02:08:20Z",
+	"Indirect": true
+}
+{
+	"Path": "golang.org/x/text",
+	"Version": "v0.43.0",
+	"Time": "2026-10-09T15:18:32Z",
+	"Indirect": true,
+	"Dir": "/Users/daniel/go/pkg/mod/golang.org/x/text@v0.43.0",
+	"GoMod": "/Users/daniel/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+	"GoVersion": "1.26.0",
+	"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+	"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+}
+{
+	"Path": "golang.org/x/tools",
+	"Version": "v0.51.0",
+	"Time": "2026-10-02T18:49:45Z",
+	"Indirect": true
+}

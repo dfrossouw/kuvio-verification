@@ -1,69 +1,73 @@
-# Kuvio verification bundle
+# kuvio-provider & Kuvio verification bundle
 
-**Status: private during review.** This repository exists so reviewers can check
-Kuvio's security-relevant claims before any of it is published. It is not a
-distribution of the Kuvio platform.
+Public repository: https://github.com/dfrossouw/kuvio-verification
 
-Kuvio is a **managed serverless platform**. You cannot run the whole platform
-yourself: only the verification material and the security-relevant source are
-shared. This bundle contains no deployment configuration, credentials, or
-production data.
+Open-source provider app and offline proof verifier for [Kuvio](https://kuvio.dev),
+a managed serverless platform with contributor-operated compute capacity and
+independently checkable Ed25519 execution proofs.
 
-## What can be verified
+Everything in this repository is MIT licensed. The hosted platform itself is
+not distributed for self-hosting.
 
-1. **Execution proofs** — a provider agent signs a canonical statement with
-   Ed25519 covering execution ID, function ID, provider ID, status, duration,
-   timestamp, and SHA-256 hashes of input and output.
-2. **Sandbox guarantees** — the documented boundaries of the JavaScript,
-   Python, and WASM execution adapters.
-3. **Threat model** — assets, trust boundaries, implemented controls, and the
-   residual risks that are *not* solved yet.
-
-## Quick verification
-
-```bash
-# Python (standard library + openssl only)
-python3 verifier/verify-proof.py fixtures/proof.json
-
-# Go reference verifier (signature, tamper, wrong-key, hash tests)
-cd verifier/go && go test ./...
-```
-
-Expected output from the Python verifier:
-
-```
-✓ SIGNATURE VALID
-  execution: 5f0f0f1e-…
-  provider:  9c8d7e6f-…
-  status:    success
-  duration:  2 ms
-```
-
-The fixture uses a **test-only key** derived from a public constant. Never use
-it for a real provider node.
-
-## Layout
+## What's here
 
 | Path | Purpose |
 | --- | --- |
-| `verifier/verify-proof.py` | Offline Python verifier (stdlib + openssl) |
-| `verifier/go` | Go reference implementation and tests |
-| `fixtures/proof.json` | Signed example (test-only key) |
-| `docs/threat-model.md` | Assets, trust boundaries, residual risks |
-| `docs/verification.md` | How to audit the system from source |
-| `source/` | Mirrored excerpts of security-relevant platform code |
-| `MANIFEST.md` | Source snapshot, included files, sync process |
-| `SECURITY.md` | Vulnerability reporting policy |
+| `provider/` | `kuvio-provider` — local web app + headless agent (Go 1.26+) |
+| `verification/` | Offline Ed25519 proof verifier, threat model, residual risks, signed fixture |
+| `SECURITY.md` | Vulnerability disclosure policy |
+| `CODE_OF_CONDUCT.md` | Community guidelines |
+| `SBOM.json` | Go module inventory for `provider/` |
+| `SHOW_HN.md` | Draft technical launch post |
 
-`source/` mirrors the original paths (`source/apps/api/internal/security/…`)
-so a reviewer can compare against the platform repository. The excerpts are
-for reading: they are part of a larger Go module and do not compile standalone.
+## Install the provider app
 
-## Reporting issues
+```bash
+curl -fsSL https://kuvio.dev/install.sh | sh
+kuvio-provider app
+```
 
-Email `security@kuvio.dev` with the affected component, reproduction steps, and
-impact. Do not open a public issue.
+Or build from source:
 
-## License
+```bash
+cd provider && go build -o kuvio-provider ./cmd/kuvio-provider
+./kuvio-provider app
+```
 
-MIT. See [LICENSE](LICENSE).
+The app binds to `127.0.0.1:8484`, uses a per-run local session token, and lets
+you connect an account, set weekly availability windows, cap CPU/memory,
+concurrency, and a daily GB-second compute budget, start/stop the node, and run
+diagnostics. `kuvio-provider run` remains available for headless services.
+
+## Verify an execution proof offline
+
+```bash
+curl -fsSL https://kuvio.dev/api/v1/proofs/EXECUTION_ID > proof.json
+python3 verification/verify-proof.py proof.json
+```
+
+Or use the bundled synthetic fixture (no network required):
+
+```bash
+python3 verification/verify-proof.py verification/fixtures/sample-proof.json
+# ✓ SIGNATURE VALID
+```
+
+Uses only Python's standard library and `openssl`. See
+`verification/README.md`, `verification/THREAT-MODEL.md`, and
+`verification/RESIDUAL-RISKS.md` for what is and isn't proven.
+
+## Honest notes
+
+- A proof proves key possession and statement integrity, **not** correct
+  execution or perfect sandbox isolation. Read `verification/RESIDUAL-RISKS.md`.
+- At $0.000012/GB-s with a 70% provider compute share, early provider
+  participation is about signed work, ledger credit, and founding-node status,
+  not spare-hardware income. Cash settlement rails are not connected yet.
+
+## Build the public bundle
+
+`scripts/prepare-public-release.sh` in the platform source repo assembles this
+bundle, rewrites the Go module path to
+`github.com/dfrossouw/kuvio-verification/provider`, generates an SBOM, and
+fails if any production IP, VM identity, or secret is detected.

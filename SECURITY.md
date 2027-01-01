@@ -1,46 +1,36 @@
 # Security policy
 
-Kuvio is being prepared for public open-source release. The repository is
-currently **private**; this policy describes how to report issues and how to
-independently verify the security-sensitive parts once published.
+## Supported scope
+
+The following are in scope for vulnerability reports:
+
+- `provider/` — the `kuvio-provider` agent and embedded local dashboard
+- `verification/` — the offline proof verifier and its documentation
+- `https://kuvio.dev` — the hosted console, API, and published verification assets
+
+The hosted platform is a managed service; do not deploy it from this repository.
 
 ## Reporting a vulnerability
 
-Please **do not** open a public issue for security problems. Email
-`security@kuvio.dev` with:
+Email **security@kuvio.dev** with:
 
-- affected component and version/commit,
-- reproduction steps or a proof-of-concept,
-- impact and suggested mitigation.
+- a description of the issue and the affected component/version,
+- reproduction steps or a minimal proof of concept,
+- the potential impact and any suggested remediation.
 
-You should receive an acknowledgement within 72 hours. We will coordinate a
-fix and disclosure timeline with you before publishing details.
+Please do not open a public issue for an unpatched vulnerability. We will
+acknowledge reports within 3 business days and coordinate disclosure once a fix
+is deployed.
 
-## Independent verification
+## Out of scope
 
-The security-relevant code is deliberately isolated so it can be audited
-without deploying the platform:
+- Social engineering or attempts against operator accounts
+- Denial of service by volume
+- Issues already disclosed in `verification/RESIDUAL-RISKS.md` (for example,
+  JavaScript memory is not hard-capped, Python is not a sandbox when enabled,
+  and a proof does not attest correct execution)
 
-- `apps/api/internal/platform/authn` — JWT issuance/verification and role
-  middleware.
-- `apps/api/internal/identity` — password hashing (bcrypt) and account data.
-- `apps/api/internal/functions/executor.go` — sandbox contract and timeouts.
-- `apps/api/internal/providers` — node ownership and availability rules.
-- `apps/api/internal/security` — API tokens, audit log, execution proofs and
-  the append-only transparency log (when enabled).
-- `apps/provider/internal/agent` — local execution and proof signing.
+## Responsible testing
 
-See [threat model](docs/threat-model.md) and
-[verification guide](docs/verification.md) for the trust boundaries,
-cryptographic choices, and commands anyone can run to check a proof.
-
-## Safe testing
-
-Use `ALLOW_MEMORY_DB=true` for local security experiments. Never test against
-production without written permission. Test accounts created by the e2e suite
-are clearly labelled and contain no real user data.
-
-## Supported versions
-
-Security fixes are applied to the latest commit on the deploy branch and to
-the most recent published CLI release.
+Use your own account and your own provider node. Do not access other users'
+data or disrupt the hosted service.

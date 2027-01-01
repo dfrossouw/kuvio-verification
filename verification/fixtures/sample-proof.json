@@ -1,0 +1,5 @@
+{
+  "statement": "{\"execution_id\":\"00000000-0000-4000-8000-000000000001\",\"function_id\":\"00000000-0000-4000-8000-000000000002\",\"provider_id\":\"00000000-0000-4000-8000-000000000003\",\"status\":\"success\",\"input_hash\":\"a6c062550d6e8a65647802baa3ac4675c47be848fa4cb5d7cc92906ac851995a\",\"output_hash\":\"fde546039a4dea9beda8d0b216b1784df6a6a476e712e8d612b1a204a450f149\",\"public_key\":\"vRMFRSPmw7AZZUXAqucYPFdH7D7mlZpY//Gbc43awC4=\",\"duration_ms\":2,\"signed_at\":\"2026-12-12T18:00:00Z\"}",
+  "signature": "J8ozoiF3+rm0GLcfhNILVy2JzqIExGIx0I2C3HlnMIolPzTljNzazTgciIZZHcLWyfUyqzXuduYsDEgGsHLwDQ==",
+  "public_key": "vRMFRSPmw7AZZUXAqucYPFdH7D7mlZpY//Gbc43awC4="
+}
